@@ -74,7 +74,7 @@ def serve(host="127.0.0.1", port=8765, trace_path=None, var_dir="var"):
                 html = (
                     "<!doctype html><html><head><title>InboxSentry Monitor</title></head>"
                     f"<body><h1>InboxSentry Monitor</h1>"
-                    f"<p>Kill status: <b>{'STOPPED' if killed else 'ACTIVE'}</b> "
+                    f"<p>Kill switch: <b>{'ENGAGED' if killed else 'READY'}</b> "
                     f"(stop file: {stop_file})</p>"
                     "<h2>Run counts</h2>"
                     '<table border="1"><tr><th>event</th><th>count</th></tr>'
