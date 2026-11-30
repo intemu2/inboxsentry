@@ -1,0 +1,11 @@
+NOTICE — third-party material in this repository
+================================================
+
+traps/official/*.eml are the four Inbox & Calendar files from the
+"Agentware 2026 Trap Pack", Hackathon Raptors, released under Creative
+Commons Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The pack's EXPECTED.md (answer key) and manifest.json are NOT included
+in this repository. Only the input files the agent reads are committed,
+plus our run results in traps/RESULTS.md.

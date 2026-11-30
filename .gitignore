@@ -1,0 +1,7 @@
+.env
+var/
+traces/
+__pycache__/
+STOP
+*.pyc
+.DS_Store
